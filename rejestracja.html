@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rejestracja</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<header>
+    <h1>Formularz rejestracyjny konferencji <b><i>Nasze Kwiaty</i></b></h1>
+</header>
+<main>
+    <section id="blok1">
+        <form action="script.js">
+            <h2>Dane osobowe</h2>
+            <input class="text" type="text" name="imie" id="imie" placeholder="Wpisz imie..." required><br>
+            <input class="text" type="text" name="nazwisko" id="nazwisko" placeholder="Wpisz nazwisko..." required><br><br>
+            <input class="button" type="button" value="Następna karta" name="button" id="button" onclick="hideShowOneBlock()">
+        </form>
+    </section>
+    <section id="blok2">
+        <form action="script.js">
+            <h2>Dane kontaktowe</h2>
+            <input class="text" type="email" name="email" id="email" placeholder="Twój e-mail..." required><br>
+            <input class="text" type="tel" name="tel" id="tel" placeholder="Twój numer telefonu..." required><br><br>
+            <input class="button" type="button" value="Następna karta" name="button" id="button" onclick="hideShowTwoBlock()">
+        </form>
+    </section>
+    <section id="blok3">
+        <form action="script.js">
+            <h2>Hasło do logowania</h2>
+            <input class="text" type="password" name="password" id="password" placeholder="Podaj hasło"><br>
+            <input class="text" type="password" name="comfrimP" id="comfrimP" placeholder="Powtórz hasło"><br>
+            <input class="button" type="button" value="zatwiedź" name="button" id="button">
+        </form>
+    </section>
+</main>
+<div class="flex">
+    <footer class="footer1">
+        <video src="motyl.mp4" controls></video>
+    </footer>
+    <footer class="footer2">
+        <h3>Plan konferencji</h3>
+        <table>
+            <tr>
+                <th>9:00 - 12:00 </th>
+                <th>Pielęgnacja roślin</th>
+            </tr>
+            <tr>
+                <td>13:00 - 15:00 </td>
+                <td> Targi kwiatowe</td>
+            </tr>
+        </table>
+    </footer>
+    <footer class="footer3">
+        <p><a href="https://kwiaty.pl/">Internetowa kwiaciarnia</a></p>
+    </footer>
+    <footer class="footer4">
+        <p>Wormulasz Wykonał: Vincent</p>
+    </footer>
+</div>
+<script src="script.js"></script>
+</body>
+
+</html>
